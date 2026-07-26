@@ -1,0 +1,16 @@
+{
+    "target": "esp32",
+    "builds": [
+        {
+            "name": "esp32-lyrat-v4.3",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_ESP32_LYRAT_V43=y",
+                "CONFIG_FLASH_DEFAULT_ASSETS=y",
+                "CONFIG_WAKE_WORD_DISABLED=n",
+                "CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=6144",
+                "CONFIG_SPIRAM=y",
+                "CONFIG_SPIRAM_BOOT_INIT=y"
+            ]
+        }
+    ]
+}
